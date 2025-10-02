@@ -9,6 +9,17 @@ package Entity;
  * @author Sandra
  */
 public enum Universo {
-        MARVEL, DC, INDEPENDIENTE
+        MARVEL, DC, INDEPENDIENTE;
     
+    public static Universo getMARVEL() {        
+        return MARVEL;
+    }
+
+    public static Universo getDC() {
+        return DC;
+    }
+
+    public static Universo getINDEPENDIENTE() {
+        return INDEPENDIENTE;
+    }
 }

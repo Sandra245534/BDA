@@ -1,0 +1,7 @@
+Entity\SuperHeroe.class
+dao\ISuperHeroeDAO.class
+Entity\IdentidadSecreta.class
+util\JpaUtil.class
+com\mycompany\superheroesjpa\SuperHeroesJPA.class
+dao\SuperHeroeDAO.class
+Entity\Universo.class

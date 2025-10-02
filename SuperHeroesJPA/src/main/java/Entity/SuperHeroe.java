@@ -44,7 +44,7 @@ public class SuperHeroe implements Serializable {
     public SuperHeroe() {
     }
 
-    public SuperHeroe(Long id, String nombre, Universo universo, IdentidadSecreta identidadSecreta, String fraseIconica) {
+    public SuperHeroe(String nombre, Universo universo, IdentidadSecreta identidadSecreta, String fraseIconica) {
         this.id = id;
         this.nombre = nombre;
         this.universo = universo;
